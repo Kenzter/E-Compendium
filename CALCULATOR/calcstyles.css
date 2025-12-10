@@ -1,0 +1,746 @@
+
+:root{
+    font-size: 16px;
+    font-family: "Orbitron";
+    --bg-color: #D5C7A3;
+    --text-color: #ffffff;
+    --navbartext-color: #cad2c5;
+    --title: "Orbitron"
+}
+
+body{
+    background-image: url(calcimages/bg.svg);
+    background-color: #344e41;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    z-index: 0;
+}
+
+body::-webkit-scrollbar{
+    width: 0.25rem;
+}
+body::-webkit-scrollbar-thumb{
+    background: #7f817e;
+}
+body::-webkit-scrollbar-track{
+    background: #344e41;
+}
+.main, .calculator{
+    margin-left: 6rem;
+    padding: 1rem;
+}
+.main{
+    color: #FDFAF6;
+    text-shadow: 0px 0px 15px rgba(0, 0, 0, 0.8);
+}
+h1{
+    font-family: "Orbitron";
+}
+p{
+    font-family: "Audiowide";
+}
+
+.calculator {
+    display: none;
+}
+
+.hidden {
+    display: none;
+}
+
+div{
+    color: black;
+}
+div h2{
+    color: #FDFAF6;
+    text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.8);
+}
+
+/*Loader*/
+.preloader {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #2C3930;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.typing-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.typing-dots div {
+    width: 10px;
+    height: 10px;
+    background-color: #DCD7C9;
+    border-radius: 50%;
+    animation: typing 1s infinite ease-in-out;
+}
+
+.typing-dots div:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-dots div:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typing {
+    0%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-8px);
+    }
+}
+.content {
+    display: none;
+}
+
+/*Inductance Calculator*/
+
+.site-title {
+    font-family: var(--title);
+    font-size: 1.2rem;
+    color: #00f7ff;
+    margin: 0;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.calculator-title {
+    font-family: "Audiowide", cursive;
+    font-size: 1.8rem;
+    margin: 10px 0 0 0;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.inductance-calculator-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.calc-box {
+    background-color: #f5f5f5;
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.answer-box {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 0;
+    display: block ;
+}
+
+.answer-box {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 0;
+    display: block ;
+}
+
+.ohmsAnswerbox{
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 200px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 0;
+    display: block ;
+}
+.image-box {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 500px;
+    height: 250px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 0;
+}
+
+.calc-box label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+.calc-box input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: "Orbitron";
+}
+
+.calc-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #727D73;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.calc-box button:hover{
+    background-color: #344e41;
+    color: #282A35;
+}
+.calc-box button:active{
+    background-color: #282A35;
+    color: #344e41;
+}
+
+.calc-box p {
+    text-align: center;
+    font-weight: normal;
+    margin-top: 10px;
+}
+
+.inductance-guidelines {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ececec;
+    border-radius: 10px;
+    color: #333;
+}
+
+.inductive-reactance-calculator-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.inductive-reactance-guidelines {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ececec;
+    border-radius: 10px;
+    color: #333;
+}
+
+/* Capacitance Calculator Styles */
+.capacitance-calculator-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.capacitance-guidelines {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ececec;
+    border-radius: 10px;
+    color: #333;
+}
+
+/* Capacitive Reactance Calculator Styles */
+.capacitive-reactance-calculator-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.capacitive-reactance-guidelines {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ececec;
+    border-radius: 10px;
+    color: #333;
+}
+
+/* Ohm's Law Calculator Styles */
+.ohms-law-calculator-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.ohms-law-calculator-container .calc-box {
+    min-height: 350px; /* Ensure consistent height */
+}
+
+.ohms-law-guidelines {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ececec;
+    border-radius: 10px;
+    color: #333;
+}
+/* (Previous CSS remains the same until .calculator class) */
+
+.calculator {
+    display: none;
+    margin-left: 6rem;
+    padding: 1rem;
+}
+
+.calculator.active {
+    display: block;
+}
+
+/* (Rest of the previous CSS remains the same) */
+/*Power*/
+.power-guidelines {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ececec;
+    border-radius: 10px;
+    color: #333;
+}
+
+.power-law-calculator-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.power-law-calculator-container .calc-box {
+    min-height: 350px; /* Ensure consistent height */
+}
+
+
+.image-box-power img{
+    border-radius: 50px;
+    width: 400px;
+    height: 400px;
+}
+
+.powerAnswerbox, .currentAnswerbox, .voltageAnswerbox, .scAnswerbox, .pcAnswerbox, .srAnswerbox, .prAnswerbox{
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 200px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 0;
+    display: block ;
+    margin-top: 25px;
+}
+
+/*SC*/
+.sc-calculator-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.sc-calculator-container .calc-box {
+    min-height: 350px; /* Ensure consistent height */
+}
+
+.sc-guidelines {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ececec;
+    border-radius: 10px;
+    color: #333;
+}
+
+
+.image-box-sc img{
+    border-radius: 50px;
+    width: 845px;
+    height: 354px;
+}
+
+/*PC*/
+.pc-calculator-container, .sr-calculator-container, .pr-calculator-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.pc-calculator-container .calc-box {
+    min-height: 350px; /* Ensure consistent height */
+}
+
+.pc-guidelines, .sr-guidelines, .pr-guidelines{
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ececec;
+    border-radius: 10px;
+    color: #333;
+}
+
+.h2{
+    color: black;
+}
+
+
+.image-box-pc img{
+    border-radius: 50px;
+    width: 662px;
+    height: 265px;
+}
+
+/*SR*/
+
+.image-box-sr img{
+    background-color: #ffffff;
+    border-radius: 50px;
+    width: 467;
+    height: 307px;
+}
+
+/*PR*/
+.image-box-pr img{
+    background-color: #ffffff;
+    border-radius: 50px;
+    width: 467;
+    height: 307px;
+}
+
+
+.navbar-nav{
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.nav-link svg{
+    min-width: 2rem;
+}
+.nav-link{
+    display: flex;
+    align-items: center;
+    height: 5rem;
+    color: var(--navbartext-color);
+    text-decoration: none;
+}
+.linktext{
+    display: none;
+    margin-left: 1rem;
+}
+
+/*Here*********************************/
+.navbar-nav {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1rem;
+    width: 100%;
+    text-align: left;
+    box-sizing: border-box;
+    color: var(--navbartext-color);
+    text-decoration: none;
+    height: auto;
+    min-height: 3.5rem;
+}
+
+.navbar:hover .nav-link .linktext{
+    justify-content: flex-start;
+    padding-left: 1rem;
+    display: inline;
+}
+
+.linktext {
+    display: none;
+    margin-left: 0.75rem;
+    white-space: nowrap;
+}
+
+
+.nav-link svg {
+    flex-shrink: 0;
+    margin-right: 0.5rem;
+    display: block;
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(0.8);
+    transition: filter 0.3s ease;
+}
+
+
+.navbar:hover .nav-link svg {
+    margin: 0 0.5rem 0 0;
+    display: inline-block;
+}
+
+.nav-link:hover .nav-icon {
+    filter: brightness(0) invert(1);
+}
+
+.nav-link:hover {
+    background-color: #52796f;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+}
+
+
+.footer-logo {
+    font-family: "Orbitron", sans-serif;
+    font-size: 2rem;
+    color: white;
+    text-shadow: 0 0 15px white;
+}
+
+.nav-toggle {
+    position: sticky;
+    top: 50%;
+    align-self: flex-end;
+    margin-right: 0.5rem;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+    background-color: #344e41;
+    padding: 0.3rem 0.6rem;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.15);
+    z-index: 100;
+}
+
+#navToggleIcon {
+    transition: transform 0.2s ease;
+}
+
+.navbar:hover #navToggleIcon {
+    content: "<";
+}
+
+
+button {
+    font-family: "Orbitron";
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 40px;
+    background-color: #727D73;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover{
+    background-color: #ffffff;
+    color: #282A35;
+}
+
+button:active{
+    background-color: #ffffff;
+    color: #282A35;
+}
+
+
+
+
+/* Add to calcstyles.css */
+
+/* Navbar icon styles */
+.nav-icon {
+    width: 30px; /* Adjust based on your icon sizes */
+    height: 30px;
+    margin: 0 auto;
+    display: block;
+    filter: brightness(0) invert(0.8); /* Makes icons light gray */
+    transition: filter 0.3s ease;
+}
+
+.nav-link:hover .nav-icon {
+    filter: brightness(0) invert(1); /* Makes icons white on hover */
+}
+
+/* Navbar item spacing */
+.nav-item {
+    padding: 0.5rem 0;
+    width: 100%;
+    text-align: center;
+}
+
+/* Center icons when navbar is collapsed */
+.nav-link {
+    justify-content: center;
+    padding: 0.5rem;
+}
+
+.navbar:hover .nav-link {
+    justify-content: flex-start;
+    padding-left: 1rem;
+}
+
+
+/* Ensure proper spacing for the home icon */
+.nav-link svg {
+    margin: 0 auto;
+    display: block;
+}
+
+.navbar:hover .nav-link svg {
+    margin: 0 0.5rem 0 0;
+    display: inline-block;
+}
+
+/* Highlight navbar items on hover */
+.nav-link:hover {
+    background-color: #52796f;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+}
+
+.nav-link:active {
+    background-color: white;
+    color: #52796f;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+}
+
+/* Glow 'E' footer logo in Orbitron font */
+.nav-footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 1rem 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    width: 100%;
+}
+
+.footer-logo {
+    font-family: "Orbitron", sans-serif;
+    font-size: 2rem;
+    color: white;
+    text-shadow: 0 0 15px white;
+}
+
+/* Ensure navbar distributes items + footer correctly */
+.navbar-nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+
+.nav-toggle {
+    position: sticky;
+    top: 50%; /* Stick around the middle as you scroll */
+    align-self: flex-end;
+    margin-right: 0.5rem; /* Space from the right edge */
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+    background-color: #344e41;
+    padding: 0.3rem 0.6rem;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.15);
+    z-index: 100;
+}
+
+
+/* Navbar base style */
+.navbar {
+    padding: 1rem 0;
+    width: 5rem; /* Slightly narrower when collapsed */
+    z-index: 99;
+    width: 5rem;
+    height: 100vh;
+    position: fixed;
+    background-color: #344e41;
+    transition: width 250ms ease;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #282A35 #41644A;
+    background-image: url(calcimages/nav2.svg);
+    display: flex;
+    flex-direction: column;
+    padding: .10rem 0;
+}
+
+
+.navbar:hover {
+    width: 17rem;
+    overflow-y: auto;
+}
+
+/* Toggle icon text change on hover */
+#navToggleIcon {
+    transition: transform 0.2s ease;
+}
+.navbar:hover #navToggleIcon {
+    content: "<";
+}
+
+/* Footer logo style */
+.footer-logo {
+    font-family: "Orbitron", sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    text-shadow: 0 0 12px white;
+}
+
+/* Navbar link labels */
+.linktext {
+    display: none;
+    margin-left: 0.5rem;
+}
+.navbar:hover .linktext {
+    display: inline;
+}

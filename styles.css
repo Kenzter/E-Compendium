@@ -1,0 +1,520 @@
+:root{
+    --text-primary: #e6b373;
+    --text-secondary: #cad2c5;
+    --bg-primary: #23232e;
+    --bg-secondary: #141418;
+}
+/*
+    FONTS
+
+.orbitron-<uniquifier> {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.audiowide-regular {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+*/
+h1{
+    font-size: 42px;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-secondary);
+}
+
+body{
+    background: #344e41;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.circle-case1{
+    width: 420px;
+    height: 410px;
+    border-top: 3px solid #a3b18a;
+    border-bottom: 3px solid #a3b18a;
+    border-right: 3px dotted #a3b18a;
+    border-left: 3px dotted #a3b18a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    -webkit-animation: circle-case2 linear 20s infinite;
+    animation: circle-case2 linear 20s infinite;
+}
+
+.circle1{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 420px;
+    bottom: 0;
+    margin: auto;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px #a3b18a;
+    z-index: 10;
+}
+.impact1{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 420px;
+    bottom: 0;
+    margin: auto;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px #a3b18a;
+    animation: impact 2s ease-in-out 1s infinite normal;
+}
+.circle2{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 420px;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px #a3b18a;
+    z-index: 10;
+}
+.impact2{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 420px;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px #a3b18a;
+    animation: impact 2s ease-in-out 1s infinite normal;
+}
+.circle3{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 410px;
+    margin: auto;
+    box-shadow: 0px 0px 20px #a3b18a;
+    z-index: 10;
+}
+.impact3{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 410px;
+    margin: auto;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px #a3b18a;
+    animation: impact 2s ease-in-out 1s infinite normal;
+}
+.circle4{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    box-shadow: 0px 0px 20px #a3b18a;
+    z-index: 10;
+}
+.impact4{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    box-shadow: 0px 0px 20px #a3b18a;
+    animation: impact 2s ease-in-out 1s infinite normal;
+    z-index: 9;
+}
+
+@keyframes impact {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(2);
+        opacity: 0;
+      }
+}
+
+
+/*Rotating Rings*/
+.circle-case2{
+    width: 360px;
+    height: 350px;
+    border-top: 7px solid #a3b18a;
+    border-bottom: 7px groove #a3b18a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    -webkit-animation: circle-case2 linear 50s infinite;
+    animation: circle-case2 linear 50s infinite;
+}
+.rotating-ring{
+    width: 280px;
+    height: 280px;
+        border-top: 10px solid #333d29;
+        box-shadow: 0px 0px 20px #333d29;
+        border-radius: 50%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        margin: auto;
+        -webkit-animation: circle-case2 linear 2s infinite;
+        animation: circle-case2 linear 2s infinite;
+}
+
+@-webkit-keyframes circle-case2{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes circle-case2{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@-webkit-keyframes rotating-ring{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes rotating-ring{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+/*inner circles*/
+.inner-circle1{
+    width: 280px;
+    height: 280px;
+    border-top: 3px solid #a3b18a;
+    border-right: 3px solid #a3b18a;
+    border-left: 3px solid #a3b18a;
+    border-bottom: 3px solid #a3b18a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+.inner-circle2{
+    width: 245px;
+    height: 245px;
+    border-top: 3px solid #a3b18a;
+    border-right: 3px solid #a3b18a;
+    border-left: 3px solid #a3b18a;
+    border-bottom: 3px solid #a3b18a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+.inner-circle3{
+    width: 235px;
+    height: 235px;
+    border: 2px dotted #a3b18a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    -webkit-animation: circle-case2 linear 100s infinite;
+    animation: circle-case2 linear 100s infinite;
+}
+.inner-circle4{
+    width: 200px;
+    height: 200px;
+    border: 3px solid #a3b18a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+.inner-circle5{
+    width: 185px;
+    height: 185px;
+    border: 3px solid #a3b18a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+@-webkit-keyframes inner-circle3{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes inner-circle3{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+/*square*/
+.square{
+    width: 250px;
+    height: 250px;
+    border: 2px dotted #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+/*diamond*/
+.diamond{
+    width: 290px;
+    height: 291px;
+    border: 2px dotted #a3b18a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    transform: rotate(45deg);
+    z-index: 1;
+}
+/*atom*/
+.atom-container{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    z-index: 1;
+}
+.atom{
+    width: 100%;
+    height: 100%;
+    border: 3px solid #a3b18a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    z-index: 1;
+}
+
+.one{
+    border-color: #081c15;
+    animation: animate01 5s ease-in-out infinite;
+    z-index: 1;
+}
+.two{
+    border-color: #081c15;
+    animation: animate01 5s ease infinite;
+    z-index: 1;
+}
+.three{
+    border-color: #081c15;
+    animation: animate01 5s ease-out infinite;
+    z-index: 1;
+}
+
+@keyframes animate01 {
+    0%{
+        rotate: 0deg;
+        width:100%;
+    }
+    50%{
+        width: 40%;
+    }
+    100%{
+        rotate: 360deg;
+        width: 100%;
+    }
+}
+@keyframes animate02 {
+    0%{
+        rotate: 0deg;
+        width:100%;
+    }
+    50%{
+        width: 40%;
+    }
+    100%{
+        rotate: 360deg;
+        width: 100%;
+    }
+}
+@keyframes animate03 {
+    0%{
+        rotate: 0deg;
+        width:100%;
+    }
+    50%{
+        width: 40%;
+    }
+    100%{
+        rotate: 360deg;
+        width: 100%;
+    }
+}
+
+
+
+
+.tooltip {
+    font-family: "Audiowide", sans-serif;
+    position: absolute;
+    bottom: 40px; /* Adjust based on positioning */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #23232e;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 19px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.orb-container:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+.calc{
+    width: 19px;
+    height: 19px;
+    position: relative;
+    margin: auto;
+    left: 5px;
+    top: 5px;
+    z-index: 10;
+}
+.info{
+    width: 18px;
+    height: 18px;
+    position: relative;
+    margin: auto;
+    left: 6px;
+    top: 5px;
+    z-index: 10;
+}
+.module{
+    width: 18px;
+    height: 18px;
+    position: relative;
+    margin: auto;
+    left: 6px;
+    top: 5px;
+    z-index: 10;
+}
+.search{
+    width: 18px;
+    height: 18px;
+    position: relative;
+    margin: auto;
+    left: 6px;
+    top: 5px;
+    z-index: 10;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #ccc;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 5px 0;
+    z-index: 10;
+}

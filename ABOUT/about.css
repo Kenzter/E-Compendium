@@ -1,0 +1,260 @@
+:root{
+    --header-font-family: "Orbitron";
+    --par-font-family: "Tagesschrift";
+    --bg-color: #27391C;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    }
+  
+  body {
+       /* background-image: url(aboutimages/bg.svg);  */
+      background-color: #344e41;
+      background-position: center;
+      background-size: cover;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      margin: 0;
+      padding: 0;
+      z-index: 0;
+  }
+  body::-webkit-scrollbar{
+      width: 0.25rem;
+  }
+  body::-webkit-scrollbar-thumb{
+      background: #7f817e;
+  }
+  body::-webkit-scrollbar-track{
+      background: #344e41;
+  }
+  
+      body{
+          overflow-x: hidden;
+          overflow-y: auto;
+          overflow-x: hidden;
+      }
+      .preloader{
+        margin: 0;
+        padding: 0;
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: #282a36;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+      
+      .loader {
+      color: #d9dec7;
+      
+      font-family: Consolas, Menlo, Monaco, monospace;
+      font-weight: bold;
+      font-size: 100px;
+      
+      opacity: 0.8;
+      
+      span {
+        display: inline-block;
+        animation: pulse 0.4s alternate infinite ease-in-out;
+      
+        &:nth-child(odd) {
+          animation-delay: 0.4s;
+        }
+      }
+      }
+      
+      @keyframes pulse {
+      to {
+        transform: scale(0.8);
+        opacity: 0.5;
+      }
+      }
+
+/* Banner and button */
+
+.back{
+  max-width: 100px;
+  background-color: #f0f8ff;
+  border-radius: 2px;
+  transition: background-color 0.2s ease-in-out;
+}
+.btn{
+  color: #282a36;
+  font-size: 18px;
+  font-family: var(--header-font-family);
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+.btn-case{
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.back:hover{
+  background-color: #116e4c;
+  cursor: pointer;
+}
+.btn:hover{
+  color: #f0f8ff;
+  cursor: pointer;
+}
+
+.banner-title{
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: white;
+  font-size: 40px;
+  font-family: var(--header-font-family);
+}
+.banner {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  margin-top: 150px;
+}
+
+.banner-container img {
+  height: auto;
+  width: 650px;
+  display: block;
+  border-radius: 2px;
+}
+
+.g-container {
+  position: absolute; 
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0; 
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  pointer-events: none; 
+  z-index: 2;
+  transform: translateY(-180px);
+}
+
+.g-container img {
+  max-width: 100%;
+  max-height: 100%;
+  height: auto;
+  width: 600px;
+}
+/* Info */
+.about-description{
+  max-width: 60%;
+}
+.feature-box {
+  font-size: 30px;
+  max-width: 80%;
+  color: white;
+  font-family: var(--par-font-family);
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-end; 
+  text-align: right;
+  margin: 100px auto;  
+}
+
+.feature-icon, .feature-box{
+  animation: appear linear; 
+  animation-timeline: view();  
+  animation-range: entry 0% cover 40%;
+}
+
+.feature-box:nth-child(even) {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.feature-icon{
+  height: auto;
+  width: 300px;
+  margin-bottom: 10px;
+}
+
+/* Animations */
+@keyframes appear {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes team-appear {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+/* Team info */
+.team-description{
+  margin: auto;
+  font-size: 20px;
+  max-width: 60%;
+  color: white;
+  font-family: var(--par-font-family);
+}
+.team-title{
+  padding: 0;
+  text-align: center;
+  color: black;
+  font-size: 20px;
+  font-family: var(--header-font-family);
+  margin:30px 0;
+}
+.team-info{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: auto 0;
+}
+
+.team-box{
+  margin: 30px 0;
+  width: fit-content;
+  background: #f0f8ff;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.team-box{
+  animation: team-appear linear; 
+  animation-timeline: view();  
+  animation-range: entry 0% cover 40%;
+}
+
+.team-icon{
+  height: auto;
+  width: 200px;
+  margin: auto;
+}
+
+.social-icon{
+  height: auto;
+  width: 30px;
+}
+
+.contacts{
+  text-decoration: none;
+  font-family: "Audiowide";
+  color: black;
+  font-size: 16px;
+}
